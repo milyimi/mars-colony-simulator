@@ -25,7 +25,7 @@
 
 ## 技術スタック
 
-- **Laravel 12** - 最新のLaravelフレームワーク
+- **Laravel 13** - 最新のLaravelフレームワーク
 - **Livewire 3.7** - リアクティブなUI
 - **SQLite** - データベース
 - **Vite** - フロントエンドビルドツール
